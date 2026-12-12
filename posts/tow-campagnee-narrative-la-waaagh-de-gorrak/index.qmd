@@ -43,7 +43,7 @@ En 2278 lors du récent conflit, aujourd'hui dénommé par les chroniqueurs sous
 :::
 
 
-Nul ne sait réellement quels pouvoirs sommeillent dans cette antique couronne, et même Gorrak est incapable de réellement comprendre la magie qui se déverse en lui depuis qu'il porte sur la tête son récent trésor de guerre. Mais une chose est certaine : sa découverte n'est pas passée inaperçue. La nouvelle s'est répandue comme un incendie dans les Principautés Frontalières et au delà. Des tribus orques et des hordes de gobelins ont commencé à converger vers la bannière du nouveau détenteur de la couronne. Certains y voient le signe d'un glorieux destin, d'autres espèrent prendre leur part du butin ou simplement participer aux prochaines batailles qui s'annoncent. Mais tous partagent désormais une même conviction : **Gorrak est un chef de guerre béni par Gork** (ou peut-être Mork !).
+Nul ne sait réellement quels pouvoirs sommeillent dans cette antique couronne, et même Gorrak est incapable de réellement comprendre la magie qui se déverse en lui depuis qu'il porte sur la tête son récent trésor de guerre. Mais une chose est certaine : sa découverte n'est pas passée inaperçue. La nouvelle s'est répandue comme un incendie dans les Principautés Frontalières et au delà. Des tribus orques et des hordes de gobelins ont commencé à converger vers la bannière du nouveau détenteur de la couronne. Certains y voient le signe d'un glorieux destin, d'autres espèrent prendre leur part du butin ou simplement participer aux prochaines batailles qui s'annoncent. Mais tous partagent désormais une même conviction : **Gorrak est un chef de guerre béni par Gork** (*ou peut-être Mork !*).
 
 Les tambours de guerre résonnent, les bannières se lèvent et les bandes rivales s'unissent sous une même voix. Fort de cette nouvelle puissance et suivi d'une marée toujours grandissante de peaux-vertes, Gorrak Eul Kolec'sioner proclame alors une immense Waaagh ! sur le vieux monde.
 
@@ -69,9 +69,7 @@ Mais bien que la menace orque soit déjà une nouvelle tragique pour tous les pe
 
 En parallèle des maraudeurs et Guerriers du Chaos délaissent le conflit au Westerland pour se joindre aux joyeusetés, des rapports font aussi état de rats géants qui semblent de plus en plus nombreux dans les égouts des grandes cités, des ogres descendent de leurs montagnes et encore bien d'autres menaces sont détectés par les sentinelles aux frontières. Néanmoins les puissances de l'ordre n'ont pas dit leur dernier mots. Bien que fragmenté l'Empire reste une puissance incontestable, de nombreux barons bretonniens ont déjà appelé à plusieurs croisades, les Nains sortent en force de leurs forteresses, des navires Hauts Elfes arrivent en nombre depuis Ulthuann, Cathay répond également présent en envoyant plusieurs bataillons depuis le Westerland et même des Hommes Lézards semblent répondre à l'aide.
 
-Encore une fois le vieux Monde s'embrase, et pas même le plus puissant devin ne peut prédire ce qu'il adviendra.
-
-----------------------------------------------------
+Encore une fois le vieux Monde s'embrase, et pas même le plus puissant devin ne peut prédire ce qu'il adviendra...
 
 
 ## Participants
@@ -88,7 +86,7 @@ Encore une fois le vieux Monde s'embrase, et pas même le plus puissant devin ne
 - Dalza : [Nains] vers Ungdrin Ankor
 - AlexisMLS : [Bretonnie] à Lyonesse
 - Provencal_le_gaullois : [Hommes-Lézards] vers Bilbali
-- Aldur : [Elfes du Désert] à Tal Amara
+- Aldur : [La délégation d'Aelsadiis](https://discord.com/channels/986707476894351400/1578393483394416762) [Elfes du Désert] à Tal Amara
 
 
 [**Faction Destruction**]{style="color:green"}

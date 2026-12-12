@@ -503,10 +503,36 @@ Le joueur qui contrôle le chariot de vivres à la fin du T6 gagne la partie, si
 
 :::
 
+----------------------------------------------------
 
----------------------------
+## Vague 4, mois de juin 2026 - Le Pont du Destin
 
-*To be continue...*
+**Organisation** : Pour ce mois de juin le MJ a défini la bataille finale à venir selon les résultats
+des joueurs tout au long de la campagne, ainsi que selon les tractations
+diplomatiques enclenchés par les joueurs durant l’interlude.
+Les autres batailles ont été défini afin d’éviter tout affrontement contre une
+armée déjà croisé par le passé.
+
+- Scénario 4: [**Prise du pont**]{style="color:orange"} ➜ [Faitfaim]{style="color:blue"} vs [Fraameto]{style="color:red"} sur le pont non loin de *Ghoulstone Keep*.
+
+- Scénario 5: **Capture de Chariot de vivre** ➜ pour tout les autres participants.
+
+### Scénario 6: Rituel Magique
+
+*La Couronne guide son nouveau maitre à travers ses songes. Elle fait comprendre aux Sylvains qu’il faut accomplir un rituel afin de lui permettre d’absorber la magie de la région et ainsi libérer sa toute puissance. Trop affaiblis pour réussir seuls, les Elfes de Athel Loren ont envoyés des missives à des Hauts Elfes afin de les convaincre de les aider à ne pas laisser tomber la Couronne dans de mauvaises mains.*
+*En effet une Waaagh Nomad approchent à vive allure, elle aussi guidé par les rêves du puissant Seigneur de Guerre Orque qui les mène. Dans sa folie ce dernier à même recruter des locaux avides de fortune.*
+
+### Conclusion de la dernière vague
+
+Les Hauts Elfes de Finarfin viennent en aide aux Elfes Sylvains de FaitFaim afin d’empêcher la Couronne de tomber aux mains de la Waaagh Nomad de Lairder1 qui a engagé en tant que mercenaires les Couronnes Renégates de JeanLama. Cette surprenante « alliance » parviendra à stopper le rituel magique de la Couronne et mettre en déroute les Elfes qui devront abandonner le précieux artefact à leur assaillants.
+
+*Le puissant Chef Orque pose alors la Couronne sur sa tête, devant ses boys admiratifs et des humains mitigés, probablement en train de se demander comment la récupérer à leur compte plus tard. L’Orque est alors nourri d’un puissant pouvoir qui coule dans ses veines, mais aussi d’une vision d’un Seigneur Squelette sur un char tiré par 8 chevaux morts qui vient à sa rencontre à la tête d’une puissante armée !*
+
+## Fin de campagne
+
+Voilà cette campagne est maintenant terminé, merci aux 20 participants de m’avoir fait vibrer, c’était un réel plaisir de mener tout ça. Félicitation à Lairder1 pour sa victoire partagé avec JeanLama. Ils leur restera une bataille à résoudre, pour enfin voir la puissance de la Couronne sur la table de jeu, mais aussi pour simplement pour survivre
+
+La suite ce poursuit dans la prochaine campagne [La Waaagh ! de Gorrak Eul Kolec'sioner](../tow-campagnee-narrative-la-waaagh-de-gorrak).
 
 ```{r, echo=FALSE}
 rule_lame_de_morsure <- "Lame de Morsure Combat F utilisateur PA-2 Arme Perforante (1), Attaques Magiques"
